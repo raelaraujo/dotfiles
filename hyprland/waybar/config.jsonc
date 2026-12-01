@@ -15,7 +15,6 @@
 			"custom/padd",
 			"custom/l_end",
             "hyprland/workspaces",
-            "network",
 			"battery",
 			"cpu",
 			"memory",
@@ -26,11 +25,11 @@
 
 		"modules-right": [
 			"custom/l_end",
-            "bluetooth",
 			"backlight",
 			"pulseaudio",
 			"pulseaudio#microphone",
 			"clock",
+            "custom/power",
 			"custom/r_end",
 			"custom/padd"
 		],
@@ -60,6 +59,13 @@
 
         "hyprland/workspaces": {
             "format": "{icon}"
+        },
+
+        "custom/power": {
+            "format": "⏻",
+            "tooltip": "Logout menu",
+            "on-click": "wlogout",
+            "signal": 10
         },
 
         "network": {
@@ -134,6 +140,8 @@
 			"rotate": 0,
 			"tooltip": false
 		},
+
+
 		"custom/l_end": {
 			"format": " ",
 			"interval": "once",

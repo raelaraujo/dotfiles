@@ -64,8 +64,8 @@ hl.on("hyprland.start", function ()
   hl.exec_cmd("swaync")
   hl.exec_cmd("hypridle")
 
-   hl.exec_cmd("wl-paste --type image --watch cliphist store")
-   hl.exec_cmd("wl-paste --type text --watch cliphist store")
+  hl.exec_cmd("wl-paste --type image --watch cliphist store")
+  hl.exec_cmd("wl-paste --type text --watch cliphist store")
 end)
 
 
@@ -140,7 +140,7 @@ hl.config({
 
         -- Change transparency of focused and unfocused windows
         active_opacity   = 1.0,
-        inactive_opacity = 0.95,
+        inactive_opacity = 1.0,
 
         shadow = {
             enabled      = true,

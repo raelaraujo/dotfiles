@@ -305,7 +305,7 @@ hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 
-hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("wlogout"))
+hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("~/.config/rofi/powermenu/type-1/powermenu.sh"))
 
 -- lock screen and notifications
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))

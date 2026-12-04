@@ -64,7 +64,7 @@
         "custom/power": {
             "format": "⏻",
             "tooltip": "Logout menu",
-            "on-click": "~/.config/rofi/powermenu/type-1/powermenu.sh",
+            "on-click": "~/.config/rofi/powermenu/type-2/powermenu.sh",
             "signal": 10
         },
 

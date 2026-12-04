@@ -5,8 +5,7 @@ bold_italic_font postscript_name=JetBrainsMonoNFM-SemiBoldItalic
 font_size 11.0
 # background #121212
 
-
 # BEGIN_KITTY_THEME
-# Cobalt2
+# Alucard
 include current-theme.conf
 # END_KITTY_THEME

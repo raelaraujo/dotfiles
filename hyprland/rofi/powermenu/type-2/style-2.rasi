@@ -1,0 +1,69 @@
+
+/*****----- Configuration -----*****/
+configuration {
+    show-icons: false;
+}
+
+/*****----- Imports -----*****/
+@import "shared/colors.rasi"
+@import "shared/fonts.rasi"
+@import "~/.config/rofi/colors/dracula.rasi"
+
+/*****----- Window -----*****/
+window {
+    transparency: "real";
+    location: center;
+    anchor: center;
+    fullscreen: false;
+    width: 620px;
+
+    background-color: @background;
+    border: 2px;
+    border-color: @selected;
+    border-radius: 16px;
+}
+
+/*****----- Mainbox -----*****/
+mainbox {
+    spacing: 0px;
+    padding: 25px;
+    background-color: transparent;
+    children: [ "listview" ];
+}
+
+/*****----- Listview -----*****/
+listview {
+    columns: 4;
+    lines: 1;
+    spacing: 14px;
+    cycle: false;
+    dynamic: true;
+    scrollbar: false;
+    layout: vertical;
+    fixed-height: true;
+    fixed-columns: true;
+    background-color: transparent;
+}
+
+/*****----- Elements -----*****/
+element {
+    padding: 35px 10px;
+    border-radius: 12px;
+    background-color: @background-alt;
+    text-color: @foreground;
+    cursor: pointer;
+}
+
+element-text {
+    font: "feather bold 30";
+    background-color: transparent;
+    text-color: inherit;
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+}
+
+element selected.normal {
+    background-color: @selected;
+    text-color: @background;
+}
+

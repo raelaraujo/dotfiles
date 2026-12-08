@@ -15,6 +15,7 @@
 			"custom/padd",
 			"custom/l_end",
             "hyprland/workspaces",
+            "power-profiles-daemon",
 			"battery",
 			"cpu",
 			"memory",
@@ -25,6 +26,7 @@
 
 		"modules-right": [
 			"custom/l_end",
+            "tray",
 			"backlight",
 			"pulseaudio",
 			"pulseaudio#microphone",
@@ -51,6 +53,18 @@
 			"rotate": 0,
             "on-click": "kitty -e htop"
 		},
+
+        "power-profiles-daemon": {
+          "format": "{icon}",
+          "tooltip-format": "Power profile: {profile}nCPU driver: {cpu_driver}nPlatform driver: {platform_driver}",
+          "tooltip": true,
+          "format-icons": {
+            "default": "",
+            "performance": "",
+            "balanced": "",
+            "power-saver": ""
+        }
+        },
 
 		"mpris": {
 			"interval": 1,
@@ -88,7 +102,7 @@
 		"tray": {
 			"icon-size": 18,
 			"rotate": 0,
-			"spacing": 10
+			"spacing": 8
 		},
 		"memory": {
 			"format": "󰾆 {used}GB",

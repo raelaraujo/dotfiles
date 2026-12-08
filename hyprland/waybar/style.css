@@ -105,9 +105,9 @@ tooltip label {
 	text-shadow: none;
 }
 
-#network {
-    padding-left: 6px;
-	padding-right: 10px;
+#power-profiles-daemon {
+    padding-left: 10px;
+	padding-right: 3px;
     color: #86afef;
 	font-size: 14px;
 	opacity: 1;

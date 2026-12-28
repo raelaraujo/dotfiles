@@ -15,7 +15,7 @@ window {
     location: center;
     anchor: center;
     fullscreen: false;
-    width: 620px;
+    width: 760px;
 
     background-color: @background;
     border: 2px;
@@ -33,7 +33,7 @@ mainbox {
 
 /*****----- Listview -----*****/
 listview {
-    columns: 4;
+    columns: 5;
     lines: 1;
     spacing: 14px;
     cycle: false;

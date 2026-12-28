@@ -8,4 +8,4 @@ vim.diagnostic.config({
     underline = false,
 })
 
-vim.cmd.colorscheme("tokyonight")
+vim.cmd.colorscheme("catppuccin-mocha")

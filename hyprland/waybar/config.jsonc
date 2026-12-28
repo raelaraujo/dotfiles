@@ -27,6 +27,7 @@
 		"modules-right": [
 			"custom/l_end",
             "tray",
+            "bluetooth",
 			"backlight",
 			"pulseaudio",
 			"pulseaudio#microphone",
@@ -104,12 +105,14 @@
 			"rotate": 0,
 			"spacing": 8
 		},
+
 		"memory": {
-			"format": "󰾆 {used}GB",
+			"format": "󰾆 {percentage}%",
+			// "format": "󰾆 {used:.2f}GB",
 			"interval": 1,
 			"max-length": 10,
 			"rotate": 0,
-			"tooltip": false,
+			"tooltip": true,
             "on-click": "kitty -e htop"
 		},
 

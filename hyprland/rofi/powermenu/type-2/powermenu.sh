@@ -1,11 +1,15 @@
 #!/usr/bin/env bash
 
+# Power Menu - Dracula
+# Poweroff | Reboot | Logout | Hibernate | Suspend
+
 dir="$HOME/.config/rofi/powermenu/type-2"
 theme="style-2"
 
 # Icons
 shutdown=""
 reboot=""
+logout="󰍃"
 hibernate="zZ"
 suspend=""
 
@@ -58,6 +62,7 @@ run_cmd() {
     case "$action" in
         poweroff) systemctl poweroff ;;
         reboot) systemctl reboot ;;
+        logout) hyprctl dispatch 'hl.dsp.exit()' ;;
         hibernate) systemctl hibernate ;;
         suspend) systemctl suspend ;;
     esac
@@ -67,6 +72,7 @@ run_cmd() {
 chosen="$(printf '%s\n' \
     "$shutdown" \
     "$reboot" \
+    "$logout" \
     "$hibernate" \
     "$suspend" | rofi_cmd)"
 
@@ -74,6 +80,7 @@ chosen="$(printf '%s\n' \
 case "$chosen" in
     "$shutdown") run_cmd poweroff ;;
     "$reboot") run_cmd reboot ;;
+    "$logout") run_cmd logout ;;
     "$hibernate") run_cmd hibernate ;;
     "$suspend") run_cmd suspend ;;
 esac

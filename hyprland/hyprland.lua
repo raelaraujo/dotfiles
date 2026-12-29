@@ -115,7 +115,7 @@ hl.permission("/usr/(lib|libexec|lib64)/xdg-desktop-portal-hyprland", "screencop
 -- Refer to https://wiki.hypr.land/configuring/core/config-options/
 hl.config({
     general = {
-        gaps_in  = 3,
+        gaps_in  = 4,
         gaps_out = 8,
 
         border_size = 3,
@@ -206,6 +206,13 @@ hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "
 --     match = { float = false, workspace = "f[1]" },
 --     border_size = 0,
 --     rounding    = 0,
+-- })
+
+-- hl.window_rule({
+--     name   =  "float-calc",
+--     match  = { class = "^KCalc$"},
+--     float  = true,
+--     center = true
 -- })
 
 -- See https://wiki.hypr.land/configuring/layouts/dwindle-layout/ for more
@@ -317,13 +324,14 @@ hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("wl-paste --primary 2>/dev/nu
 -- Screenshots
 hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m region"))
 hl.bind(mainMod .. " + Print", hl.dsp.exec_cmd("hyprshot -m output -m active"))
-hl.bind("CTRL + Print", hl.dsp.exec_cmd("hyprshot -m region -- swappy -f"))
+-- hl.bind("CTRL + Print", hl.dsp.exec_cmd("hyprshot -m region -- swappy -f"))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + up",    hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + down",  hl.dsp.focus({ direction = "down" }))
+
 
 -- Switch workspaces with mainMod + [0-9]
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]

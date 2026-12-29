@@ -22,13 +22,7 @@ alias ..="cd .."
 alias ...="cd ../.."
 alias ....="cd ../../.."
 
-alias gst="git status"
-alias ga="git add"
-# alias gd="git diff"
-# alias gco="git checkout"
 # alias gl="git log --oneline --graph --decorate --all"
-# alias gc="git commit"
-# alias gpo="git push origin"
 # alias grb="git reset --hard HEAD~1"
 
 # [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
